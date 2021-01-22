@@ -1,4 +1,4 @@
-> This is work in progress. More information will arrive soon!
+> This is a work in progress. More information will arrive soon!
 
 There are some minimum requirements for your theme to run. That is:
 
