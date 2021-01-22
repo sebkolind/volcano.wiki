@@ -45,10 +45,10 @@ $app = new Volcano();
 ?>
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="utf-8">
-    <title>My site &mdash; <?php echo $app->getMeta('title');?></title>
-    <meta name="description" content="<?php echo $app->getMeta('description');?>">
+<head>
+  <meta charset="utf-8">
+  <title>My site &mdash; <?php echo $app->getMeta('title');?></title>
+  <meta name="description" content="<?php echo $app->getMeta('description');?>">
 </head>
 <body>
   <?php echo $app->render(); ?>
