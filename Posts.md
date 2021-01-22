@@ -22,7 +22,7 @@ That also means that the filename should be all lowercase with `-` instead of sp
 
 In Volcano you can specify metadata of a Post in the form of comments put like this:
 
-```md
+```markdown
 <!--
 * Title: My first post
 * Description: This is the description
