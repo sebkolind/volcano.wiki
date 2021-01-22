@@ -30,7 +30,7 @@ use Volcano\Volcano;
 $app = new Volcano();
 
 foreach ($app->posts() as $post) {
-  $post->link() . '<br />';
+  echo $post->link() . '<br />';
 }
 ```
 
