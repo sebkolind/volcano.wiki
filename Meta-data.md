@@ -1,0 +1,57 @@
+## Meta data
+
+Both Pages, Posts, and Templates enable you to add meta data like title, description, and keywords directly in the header of the file:
+
+## Pages & Posts
+
+```markdown
+<!--
+* Title: My blog post
+* Description: I am just a regular blog post.
+* Written: 01/01/20 10:40:39
+-->
+
+# This is my first blog post with Volcano
+
+It is a breeze to get started, and lovely to work with😉
+```
+
+## Templates
+
+```php
+<?php
+/**
+ * Title: All blog posts
+ * Description: This is all blog posts on my website
+ */
+
+use Volcano\Volcano;
+
+$app = new Volcano();
+
+foreach ($app->posts() as $post) {
+  $post->link() . '<br />';
+}
+```
+
+## Retrieve meta data in a Theme
+
+Later, when you want to show the meta data in your theme, you simply call the `getMeta(string $type)` method like so:
+
+```php
+<?php
+use Volcano\Volcano;
+$app = new Volcano();
+?>
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>My site &mdash; <?php echo $app->getMeta('title');?></title>
+    <meta name="description" content="<?php echo $app->getMeta('description');?>">
+</head>
+<body>
+  <?php echo $app->render(); ?>
+</body>
+</html>
+```
