@@ -12,6 +12,29 @@ If Posts did not live in their own directory you would have to specify what type
 
 Pages will take precedence over Posts. That means if you have a file located at `site/pages/hello-world.md` and another one located at `site/posts/hello-world.md` Volcano will serve the page over the post.
 
+## Organizing in subdirectories
+
+You can organize all your posts in subdirectories like so:
+
+```bash
+- site
+  - posts
+    - sub1
+      my-post-in-sub1.md
+    - sub2
+      another-nested-post.md
+      this-is-second-post.md
+  post-not-in-sub.md
+  another-not-in-sub-post.md
+```
+
+The way you structure your Posts will reflect on how you access them:
+
+```bash
+site/posts/sub1/my-post-in-sub1.md -> https://your-domain.com/sub1/my-post-in-sub1
+site/posts/post-not-in-sub.md -> https://your-domain.com/post-not-in-sub
+```
+
 ## The name of the file
 
 The filename of your post equals the URL it can be accessed at. For example, a file called `my-fist-post.md` will be accessible at `http://my-website.com/my-first-post`.
