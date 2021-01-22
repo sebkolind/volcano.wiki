@@ -1,6 +1,6 @@
-## Meta data
+## Metadata
 
-Both Pages, Posts, and Templates enable you to add meta data like title, description, and keywords directly in the header of the file:
+Both Pages, Posts, and Templates enable you to add metadata like title, description, and keywords directly in the header of the file:
 
 ## Pages & Posts
 
