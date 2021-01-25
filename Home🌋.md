@@ -2,8 +2,8 @@
 
 Welcome to the Volcano wiki!📚
 
-Follow the links to the right which will guide you through the fundamentals of Volcano.
+Follow the links to the right to be guided through the fundamentals of Volcano.
 
-## Documentation
+## Need help?
 
-Volcano has a well-documented codebase. Reading through that should give you a good idea of what Volcano is all about.
+If you need any help at all feel free to join [Discussions](https://github.com/sebastianks/volcano/discussions), [Discord](https://discord.gg/pujumPht) or reach out to me [@s_kolind](https://twitter.com/s_kolind).
