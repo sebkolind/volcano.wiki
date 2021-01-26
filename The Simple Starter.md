@@ -1,9 +1,11 @@
 This is a simple starter for Volcano. It gives you an idea of how to add a simple HTML structure to your content.
 
 ```php
-# site/app.php
+# /app.php
 <?php
+
 use Volcano\Volcano;
+
 return new Volcano();
 ```
 
