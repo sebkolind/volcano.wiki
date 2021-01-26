@@ -1,6 +1,6 @@
 > This is a work in progress. More information will arrive soon!
 
-☝ This document expects that you copied the starter bundled with Volcano:
+:point_up_2: This document expects that you copied the starter bundled with Volcano:
 
 ```bash
 cd ~/path/to/project
@@ -20,7 +20,7 @@ Volcano will now serve your app from `site/theme/index.php` which at it's lighte
 # Get our App instance
 $app = require __DIR__ . '/../app.php';
 
-# This is where the magic happens 🧙‍♂️
+# This is where the magic happens :mage_man:
 echo $app->render();
 ```
 
