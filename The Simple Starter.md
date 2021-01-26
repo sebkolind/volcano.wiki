@@ -67,6 +67,7 @@ $app = require __DIR__ . '/../app.php';
 ```
 
 ```php
+<?php
 # site/theme/templates/posts.php
 # when you visit https://your-site.com/posts you would see this
 $app = require __DIR__ . '/../../app.php';
