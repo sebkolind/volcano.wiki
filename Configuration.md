@@ -16,9 +16,6 @@ $app = new Volcano([
     # Use a 404 page?
     # If turned on Volcano will render `pages/404.md` when it is relevant.
     'use404' => true,
-    # Set to dev mode?
-    # When set to true Volcano will output PHP errors.
-    'isDev' => false,
     # Paths
     # All the paths that Volcano use to determine where the Theme and Pages, Posts and Templates is located.
     'paths' => [
