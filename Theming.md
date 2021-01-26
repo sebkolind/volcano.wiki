@@ -16,9 +16,10 @@ Volcano will now serve your app from `site/theme/index.php` which at it's lighte
 
 ```php
 <?php
+# site/theme/index.php
 
 # Get our App instance
-$app = require __DIR__ . '/../app.php';
+$app = require __DIR__ . '/../../app.php';
 
 # This is where the magic happens 🧙‍♂️
 echo $app->render();

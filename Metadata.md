@@ -30,7 +30,7 @@ use Volcano\Volcano;
 $app = new Volcano();
 
 foreach ($app->posts() as $post) {
-  echo $post->link() . '<br />';
+    echo $post->link() . '<br />';
 }
 ```
 
@@ -40,18 +40,17 @@ Later, when you want to show the meta data in your theme, you simply call the `g
 
 ```php
 <?php
-use Volcano\Volcano;
-$app = new Volcano();
+    $app = require __DIR__ . '/../../app.php';
 ?>
 <!DOCTYPE html>
 <html>
 <head>
-  <meta charset="utf-8">
-  <title>My site &mdash; <?php echo $app->getMeta('title');?></title>
-  <meta name="description" content="<?php echo $app->getMeta('description');?>">
+    <meta charset="utf-8">
+    <title>My site &mdash; <?php echo $app->getMeta('title');?></title>
+    <meta name="description" content="<?php echo $app->getMeta('description');?>">
 </head>
 <body>
-  <?php echo $app->render(); ?>
+    <?php echo $app->render(); ?>
 </body>
 </html>
 ```

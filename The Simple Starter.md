@@ -10,7 +10,7 @@ return new Volcano();
 ```php
 # site/theme/index.php
 <?php
-$app = require __DIR__ . '/../app.php';
+$app = require __DIR__ . '/../../app.php';
 ?>
 <!DOCTYPE html>
 <html>
@@ -47,7 +47,7 @@ You could do something like this:
 ```php
 # site/theme/header.php
 <?php
-$app = require __DIR__ . '/../app.php';
+$app = require __DIR__ . '/../../app.php';
 ?>
 <!DOCTYPE html>
 <html>
@@ -73,7 +73,7 @@ $app = require __DIR__ . '/../app.php';
 $app = require __DIR__ . '/../../app.php';
 
 # require the header.php we just created
-require __DIR__ . '/../header.php';
+require __DIR__ . '/../theme/header.php';
 
 foreach ($app->posts() as $post) {
     # posts/hello-world.md -> <a href="/hello-world">Hello World</a>
@@ -81,7 +81,7 @@ foreach ($app->posts() as $post) {
 }
 
 # require the footer.php we just created
-require __DIR__ . '/../footer.php';
+require __DIR__ . '/../theme/header.php';
 ```
 
 ## Starter templates
