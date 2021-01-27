@@ -43,3 +43,21 @@ foreach ($app->posts() as $post) {
     echo '<a href="' . $post->link() . '">' . $post->getMeta('title') . '</a>';
 }
 ```
+
+## Assets
+
+You can add images, CSS and Javascript inside of your theme in a `site/theme/assets` directory and add those to your app as you normally would.
+Volcano does not have any opinions on how you structure your theme files - apart from the `index.php` requirement.
+
+A CSS file located in the `site/theme/assets` directory could be included in a `site/theme/header.php` like this:
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <!-- This part is just a regular HTML link -->
+    <link rel="stylesheet" href="/site/theme/assets/styles.css" />
+  </head>
+</html>
+```
