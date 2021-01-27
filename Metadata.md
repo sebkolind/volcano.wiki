@@ -25,9 +25,7 @@ It is a breeze to get started, and lovely to work with😉
  * Description: This is all blog posts on my website
  */
 
-use Volcano\Volcano;
-
-$app = new Volcano();
+$app = require __DIR__ . '/../../app.php';
 
 foreach ($app->posts() as $post) {
     echo $post->link() . '<br />';
