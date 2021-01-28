@@ -1,4 +1,4 @@
-This is a collection of commonly used terms when using and talking about Volcano:
+This is a collection of commonly used terms when using and talking about Volcano.
 
 ## The Route
 
