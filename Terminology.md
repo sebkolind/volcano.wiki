@@ -15,7 +15,7 @@ See `resolvedRoute()` for more information.
 
 ## The Magic
 
-A term used a lot in the documentation and wiki of Volcano. It's the vital method to call and there
+A term used a lot in the documentation and wiki of Volcano. It's the vital method to call and therefore
 magic felt like a proper term. Renders your Entry.
 
 See `render()` for more information.
