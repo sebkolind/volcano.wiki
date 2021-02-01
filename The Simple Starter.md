@@ -74,7 +74,7 @@ $app = require __DIR__ . '/../../app.php';
 # require the header.php we just created
 require __DIR__ . '/../header.php';
 
-foreach ($app->posts() as $post) {
+foreach ($app->getEntries('posts') as $post) {
     # posts/hello-world.md -> <a href="/hello-world">Hello World</a>
     echo '<a href="' . $post->link() . '">' . $post->getMeta('title') . '</a>';
 }

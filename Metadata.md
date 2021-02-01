@@ -29,7 +29,7 @@ use Volcano\Volcano;
 
 $app = new Volcano();
 
-foreach ($app->posts() as $post) {
+foreach ($app->getEntries('posts') as $post) {
   echo $post->link() . '<br />';
 }
 ```

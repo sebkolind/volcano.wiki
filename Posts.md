@@ -4,7 +4,7 @@ Posts in Volcano are written in Markdown and placed in the `site/posts` director
 
 Posts and Pages are pretty much the same with the difference of where you put the Markdown files you write.
 
-The reason for Posts to exist is simply a question of separating the concerns. With Posts being in its own directory makes it easier to create methods like `posts()` which get all Posts from the `POSTS` directory in an array, which later can be presented as a list of all your blog posts.
+The reason for Posts to exist is simply a question of separating the concerns. With Posts being in its own directory makes it easier to create methods like `getEntries('posts')` which get all Posts from the `POSTS` directory in an array, which later can be presented as a list of all your blog posts.
 
 If Posts did not live in their own directory you would have to specify what type, either Page or Post, you were composing in form of a metadata tag in the header. The directory structure seems easier. Right?
 

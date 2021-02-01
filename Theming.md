@@ -27,7 +27,7 @@ An example could be a page which lists all your Posts:
 <?php
 $app = require __DIR__ . '/../app.php';
 
-foreach ($app->posts() as $post) {
+foreach ($app->getEntries('posts') as $post) {
     # posts/hello-world.md -> <a href="/hello-world">Hello World</a>
     echo '<a href="' . $post->link() . '">' . $post->getMeta('title') . '</a>';
 }
