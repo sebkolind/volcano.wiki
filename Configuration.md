@@ -10,9 +10,6 @@ The **default options** are the ones set for each option below.
 use Volcano\Volcano;
 
 $app = new Volcano([
-    # Use a 404 page?
-    # If turned on Volcano will render `pages/404.md` when it is relevant.
-    'use404' => true,
     # Paths
     # All the paths that Volcano use to determine where the Theme and Pages, Posts and Templates is located.
     'paths' => [
