@@ -1,16 +1,18 @@
 This is a simple starter for Volcano. It gives you an idea of how to add a simple HTML structure to your content.
 
 ```php
-# site/app.php
+# /app.php
 <?php
+
 use Volcano\Volcano;
+
 return new Volcano();
 ```
 
 ```php
 # site/theme/index.php
 <?php
-$app = require __DIR__ . '/../app.php';
+$app = require __DIR__ . '/../../app.php';
 ?>
 <!DOCTYPE html>
 <html>
@@ -47,7 +49,7 @@ You could do something like this:
 ```php
 # site/theme/header.php
 <?php
-$app = require __DIR__ . '/../app.php';
+$app = require __DIR__ . '/../../app.php';
 ?>
 <!DOCTYPE html>
 <html>
@@ -67,12 +69,13 @@ $app = require __DIR__ . '/../app.php';
 ```
 
 ```php
+<?php
 # site/theme/templates/posts.php
 # when you visit https://your-site.com/posts you would see this
 $app = require __DIR__ . '/../../app.php';
 
 # require the header.php we just created
-require __DIR__ . '/../header.php';
+require __DIR__ . '/../theme/header.php';
 
 foreach ($app->getEntries('posts') as $post) {
     # posts/hello-world.md -> <a href="/hello-world">Hello World</a>
@@ -80,7 +83,7 @@ foreach ($app->getEntries('posts') as $post) {
 }
 
 # require the footer.php we just created
-require __DIR__ . '/../footer.php';
+require __DIR__ . '/../theme/header.php';
 ```
 
 ## Starter templates
