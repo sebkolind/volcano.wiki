@@ -11,6 +11,9 @@ When a page is requested the following happens in Volcano:
 - An Entry.
   - Loads `site/theme/index.php`
   - **Note:** Pages takes precedence over Posts.
+- 404.
+  - If a 404 page exists in `site/pages` load that.
+  - Otherwise send header() with 404 as HTTP response.
 - Nothing.
   - This is typically due to an error in your setup.
 
