@@ -13,3 +13,5 @@ When a page is requested the following happens in Volcano:
   - **Note:** Pages takes precedence over Posts.
 - Nothing.
   - This is typically due to an error in your setup.
+
+These can be found in the `resolvedRoute()` method in Volcano.php.
