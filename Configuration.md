@@ -10,9 +10,6 @@ The **default options** are the ones set for each option below.
 use Volcano\Volcano;
 
 $app = new Volcano([
-    # Use the Home template?
-    # If turned on Volcano will try to load `site/templates/home.php`
-    'useHomeTemplate' => false,
     # Use a 404 page?
     # If turned on Volcano will render `pages/404.md` when it is relevant.
     'use404' => true,
